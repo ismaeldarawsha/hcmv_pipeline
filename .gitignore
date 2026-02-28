@@ -1,0 +1,14 @@
+reads/
+mapped_reads/
+assembly/
+HCMV_genome/
+HCMV_index/
+blast_db/
+blast_input/
+blast_results/
+assembly_stats/
+logs/
+.snakemake/
+fasterq.tmp*/
+test_data/SRR*
+*.sra

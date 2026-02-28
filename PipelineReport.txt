@@ -1,0 +1,54 @@
+======================================================================
+BOWTIE2 MAPPING STATISTICS
+======================================================================
+
+Sample SRR5660030 had 2259287 read pairs before and 1562296 read pairs after Bowtie2 filtering.
+Sample SRR5660033 had 2004530 read pairs before and 1249472 read pairs after Bowtie2 filtering.
+Sample SRR5660044 had 2730258 read pairs before and 1922300 read pairs after Bowtie2 filtering.
+Sample SRR5660045 had 2476889 read pairs before and 1274769 read pairs after Bowtie2 filtering.
+
+======================================================================
+SPADES ASSEMBLY STATISTICS
+======================================================================
+
+In the assembly of sample SRR5660030, there are 46 contigs > 1000 bp and 175979 total bp.
+In the assembly of sample SRR5660033, there are 46 contigs > 1000 bp and 62129 total bp.
+In the assembly of sample SRR5660044, there are 59 contigs > 1000 bp and 119734 total bp.
+In the assembly of sample SRR5660045, there are 58 contigs > 1000 bp and 99622 total bp.
+
+======================================================================
+BLAST RESULTS (Top 5 hits per sample)
+======================================================================
+
+SRR5660030:
+sacc	pident	length	qstart	qend	sstart	send	bitscore	evalue	stitle
+EF999921.1	100.000	17556	19	17574	102890	120445	32420	0.0	EF999921.1 Human herpesvirus 5 strain TB40/E clone TB40-BAC4, complete sequence
+MT070140.1	100.000	17556	19	17574	70620	88175	32420	0.0	MT070140.1 UNVERIFIED: Human betaherpesvirus 5 isolate P10, complete genome
+MW439038.1	100.000	17556	19	17574	70248	87803	32420	0.0	MW439038.1 Human betaherpesvirus 5 strain TB40/EF, complete genome
+MW439039.1	100.000	17556	19	17574	70248	87803	32420	0.0	MW439039.1 Human betaherpesvirus 5 strain TB40/EE, complete genome
+PV474284.1	100.000	17556	19	17574	64175	81730	32420	0.0	PV474284.1 UNVERIFIED: Mutant Human betaherpesvirus 5 clone TB40E_UL135stop, complete sequence
+
+SRR5660033:
+sacc	pident	length	qstart	qend	sstart	send	bitscore	evalue	stitle
+EF999921.1	99.974	3846	1	3846	69647	65802	7097	0.0	EF999921.1 Human herpesvirus 5 strain TB40/E clone TB40-BAC4, complete sequence
+MT044484.1	99.974	3846	1	3846	36958	33113	7097	0.0	MT044484.1 Human betaherpesvirus 5 strain HAN-SOT4, complete genome
+MT070140.1	99.974	3846	1	3846	37377	33532	7097	0.0	MT070140.1 UNVERIFIED: Human betaherpesvirus 5 isolate P10, complete genome
+MW439038.1	99.974	3846	1	3846	37005	33160	7097	0.0	MW439038.1 Human betaherpesvirus 5 strain TB40/EF, complete genome
+MW439039.1	99.974	3846	1	3846	37005	33160	7097	0.0	MW439039.1 Human betaherpesvirus 5 strain TB40/EE, complete genome
+
+SRR5660044:
+sacc	pident	length	qstart	qend	sstart	send	bitscore	evalue	stitle
+EF999921.1	100.000	6077	1	6077	97830	91754	11223	0.0	EF999921.1 Human herpesvirus 5 strain TB40/E clone TB40-BAC4, complete sequence
+MT070140.1	100.000	6077	1	6077	65560	59484	11223	0.0	MT070140.1 UNVERIFIED: Human betaherpesvirus 5 isolate P10, complete genome
+MW439038.1	100.000	6077	1	6077	65188	59112	11223	0.0	MW439038.1 Human betaherpesvirus 5 strain TB40/EF, complete genome
+MW439039.1	100.000	6077	1	6077	65188	59112	11223	0.0	MW439039.1 Human betaherpesvirus 5 strain TB40/EE, complete genome
+PV474283.1	100.000	6077	1	6077	59113	53037	11223	0.0	PV474283.1 UNVERIFIED: Mutant Human betaherpesvirus 5 clone TB40/E-WT, complete sequence
+
+SRR5660045:
+sacc	pident	length	qstart	qend	sstart	send	bitscore	evalue	stitle
+JX512204.1	100.000	4297	1	4297	134858	130562	7936	0.0	JX512204.1 Human herpesvirus 5 strain HAN16, complete genome
+EF999921.1	100.000	4297	1	4297	167487	163191	7936	0.0	EF999921.1 Human herpesvirus 5 strain TB40/E clone TB40-BAC4, complete sequence
+MT044481.1	100.000	4297	1	4297	135046	130750	7936	0.0	MT044481.1 Human betaherpesvirus 5 strain GLA-SOT2, complete genome
+MT070140.1	100.000	4297	1	4297	135217	130921	7936	0.0	MT070140.1 UNVERIFIED: Human betaherpesvirus 5 isolate P10, complete genome
+MW439038.1	100.000	4297	1	4297	134845	130549	7936	0.0	MW439038.1 Human betaherpesvirus 5 strain TB40/EF, complete genome
+
